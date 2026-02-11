@@ -1,0 +1,5 @@
+from bilibili_api import Credential, sync
+cred = Credential(
+  sessdata="9093e06d%2C1786288389%2C5245a%2A22CjD_O8-Pvoe9Ub4GIFKSQC0tOYob_grVGi3REIKsMVoZRumdztVKpIWjKD3pOh9tC_kSVmxDTDJEcHVGOXgtR19yRzE4dnNXc1JyZ2hVaXh1RGxPc21HQmJUVmdEYi1YNkNHNDVvUEhkQ3RpNFN5bnFQTDZlS0h3bEx5VElCekdrMlg1enR0OHBnIIEC", 
+  bili_jct="31bec03b91a288fba562fc338b6a73d9"
+  )

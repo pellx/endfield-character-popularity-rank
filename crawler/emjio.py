@@ -1,17 +1,14 @@
 from bilibili_api import emoji, sync, Credential, Picture
+from cred import cred
 import os
 
-EMOJI_NAME = "mygo"
+EMOJI_NAME = "原"
 
 async def main():
-  credential = Credential(
-    sessdata="127b4b7e%2C1786264349%2Cee5a1%2A22CjAha-Qhl9Jgri5aEMtSAof5LausnzUbtDrh0CXn87wE7W01A2J3XxV5eJd9qL5Up38SVmVWQzRDWjc5cWpLUlVia2U0U0FDcVVTQmJnSTZYU0F2NzRYMllKalA2dHhzSFZxYVdyTFRYZUYxX0c5U0xaUWtSOEJHaWtSckp5c1c4V0ZWaldYVWtBIIEC",
-    bili_jct="e603cf21ffe2961b111db6c766b9debc",
-  )
   if not os.path.exists(EMOJI_NAME):
     os.makedirs(EMOJI_NAME)
 
-  emojis = await emoji.get_all_emoji(credential=credential)
+  emojis = await emoji.get_all_emoji(credential=cred)
   for pkg in emojis["all_packages"]:
     if pkg["text"] == EMOJI_NAME:
       detail = await emoji.get_emoji_detail(int(pkg["id"]))
