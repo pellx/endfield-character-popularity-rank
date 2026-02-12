@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>排行看板</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+  <style>
+    body {
+      background-color: #f4f7f6;
+      display: flex;
+      justify-content: center;
+      padding-top: 50px;
+    }
+
+    #main {
+      width: 800px;
+      height: 600px;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div id="main"></div>
+
+  <script>
+    var chartDom = document.getElementById('main');
+    var myChart = echarts.init(chartDom);
+
+    // 对应你爬虫的三个关键词及其初始颜色
+    const keywords = ['原神', '鸣潮', '终末地'];
+    const colors = {
+      '原神': '#0071c5',
+      '鸣潮': '#ff4d4f',
+      '终末地': '#ffc107'
+    };
+
+    // 模拟初始数据
+    let data = [
+      { name: '原神', value: 0 },
+      { name: '鸣潮', value: 0 },
+      { name: '终末地', value: 0 }
+    ];
+
+    function getOption() {
+      return {
+        title: { text: '2025-02-12浏览量', left: 'center' },
+        grid: { top: 80, bottom: 30, left: 150, right: 80 },
+        xAxis: {
+          type: 'value',
+          max: 'dataMax', // 自动根据最大值调整刻度
+          splitLine: { show: true }
+        },
+        yAxis: {
+          type: 'category',
+          data: data.map(item => item.name),
+          inverse: true, // 排名最高的在最上面
+          animationDuration: 300,
+          animationDurationUpdate: 300
+        },
+        series: [{
+          realtimeSort: true, // 核心配置：开启实时排序动画
+          name: '视频数',
+          type: 'bar',
+          data: data.map(item => ({
+            name: item.name,
+            value: item.value,
+            itemStyle: { color: colors[item.name] }
+          })),
+          label: {
+            show: true,
+            position: 'right',
+            valueAnimation: true // 数字跳动动画
+          },
+          encode: { x: 0, y: 1 }
+        }],
+        animationDuration: 0,
+        animationDurationUpdate: 1000, // 排名变换时的过渡时间
+        animationEasing: 'linear',
+        animationEasingUpdate: 'linear'
+      };
+    }
+
+    myChart.setOption(getOption());
+
+    // 模拟数据更新逻辑，你需要把这里改为 fetch 你的 JSON 文件
+    async function fetchData() {
+      // 这里替换为你的逻辑：
+
+      const res = await fetch('./2026-02-12-pr/原神/IDdictionary.json');
+      const json = await res.json();
+      const count = Object.keys(json).length - 1;
+
+      // 演示动态增长效果
+      data.forEach(item => {
+        item.value += Math.round(Math.random() * 100);
+      });
+
+      myChart.setOption(getOption());
+    }
+
+    // 每 3 秒模拟一次增长，如果是真实数据建议设为 15 分钟
+    setInterval(fetchData, 1000 * 60 * 15);
+
+  </script>
+</body>
+
+</html>
