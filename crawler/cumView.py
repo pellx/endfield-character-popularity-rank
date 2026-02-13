@@ -46,7 +46,7 @@ async def getVidoData(aid):
     print(f"视频 {aidint} 捕获时发生意外错误: {e}")
     return None
 
-async def mainTask(keyword):
+async def mainTask(keyword,today):
   print(f"开始处理[{keyword}]")
   video_list_json_url = os.path.join(today, keyword, 'IDdictionary.json')
   all_data_json_url = os.path.join(today, keyword, all_data_json)
@@ -82,8 +82,6 @@ async def mainTask(keyword):
     json.dump(videoList, f, indent=4, ensure_ascii=False)
   print(f"{keyword}done")
 
-async def main():
-  tasks = [mainTask(kw) for kw in keywords]
+async def cumView(today):
+  tasks = [mainTask(kw,today) for kw in keywords]
   await asyncio.gather(*tasks)
-
-sync(main())
