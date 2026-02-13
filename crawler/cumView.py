@@ -23,7 +23,6 @@ rate_map = {
     "likeRate": "allLike"
 }
 
-today = '2026-02-12'
 time_now = datetime.now().strftime("%Y%m%d%H%M")
 all_data_json = f"{time_now}allData.json"
 keywords = ["原神", "鸣潮", "终末地"]

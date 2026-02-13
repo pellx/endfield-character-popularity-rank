@@ -2,7 +2,7 @@ from bilibili_api import emoji, sync, Credential, Picture
 from cred import cred
 import os
 
-EMOJI_NAME = "原"
+EMOJI_NAME = "魔法少女的魔女审判"
 
 async def main():
   if not os.path.exists(EMOJI_NAME):
