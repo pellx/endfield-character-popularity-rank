@@ -141,6 +141,7 @@ async def mainTask(keyword):
     saveJson(dictionPath,IDdictionary)
     print(f"[{keyword}][{data_str}]总获取{len(IDdictionary)}个视频")
     await asyncio.sleep(max(0, 1 -sleepTimes*0.2))
+    
 async def main():
   for keyword in keywords:
     await mainTask(keyword)

@@ -61,16 +61,15 @@ async def mainTask(keyword,today):
     if (videoNum % 20) == 0:
       print(f"[{keyword}]:已处理{videoNum}个视频")
     await asyncio.sleep(0.4)
-    if (videoList[video] == -1):
-      info = await getVidoData(video)
-      if info == None:
-        videoList[video] = None
-        continue
-      stat_data = info["stat"]
-      videoList[video] = {}
-      for a,b in stats_map.items():
-        videoList[video][a] = stat_data[a]
-        all_data[b] = stat_data[a] + all_data.get(b, 0)
+    info = await getVidoData(video)
+    if info == None:
+      videoList[video] = None
+      continue
+    stat_data = info["stat"]
+    videoList[video] = {}
+    for a,b in stats_map.items():
+      videoList[video][a] = stat_data[a]
+      all_data[b] = stat_data[a] + all_data.get(b, 0)
 
   for a,b in rate_map.items():
     all_data[a] = all_data[b] / (all_data["allView"]+1)
