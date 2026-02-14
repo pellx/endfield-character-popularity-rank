@@ -15273,7 +15273,15 @@
         "share": 0,
         "like": 24
     },
-    "116057364759034": -1,
+    "116057364759034": {
+        "view": 34193,
+        "danmaku": 157,
+        "reply": 278,
+        "favorite": 715,
+        "coin": 40,
+        "share": 1396,
+        "like": 2510
+    },
     "116057347989456": {
         "view": 219,
         "danmaku": 0,
@@ -15784,6 +15792,789 @@
         "reply": 1,
         "favorite": 1,
         "coin": 2,
+        "share": 0,
+        "like": 3
+    },
+    "116064126179040": {
+        "view": 154,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 3
+    },
+    "116064126046067": {
+        "view": 139,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 3
+    },
+    "116064092422710": {
+        "view": 121,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 3
+    },
+    "116064075646824": {
+        "view": 108,
+        "danmaku": 0,
+        "reply": 2,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 2
+    },
+    "116064058869295": {
+        "view": 1012,
+        "danmaku": 0,
+        "reply": 5,
+        "favorite": 227,
+        "coin": 2,
+        "share": 3,
+        "like": 214
+    },
+    "116063974983659": {
+        "view": 365,
+        "danmaku": 0,
+        "reply": 7,
+        "favorite": 6,
+        "coin": 22,
+        "share": 3,
+        "like": 22
+    },
+    "116063891232243": {
+        "view": 128,
+        "danmaku": 0,
+        "reply": 4,
+        "favorite": 2,
+        "coin": 1,
+        "share": 0,
+        "like": 17
+    },
+    "116063857545359": {
+        "view": 34,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 0
+    },
+    "116063840766196": {
+        "view": 200,
+        "danmaku": 0,
+        "reply": 4,
+        "favorite": 3,
+        "coin": 2,
+        "share": 1,
+        "like": 13
+    },
+    "116063740101113": {
+        "view": 2969,
+        "danmaku": 2,
+        "reply": 13,
+        "favorite": 214,
+        "coin": 4,
+        "share": 21,
+        "like": 1752
+    },
+    "116063706611996": {
+        "view": 6026,
+        "danmaku": 1,
+        "reply": 105,
+        "favorite": 9,
+        "coin": 17,
+        "share": 13,
+        "like": 149
+    },
+    "116063656219049": {
+        "view": 185,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 5
+    },
+    "116063656281870": {
+        "view": 1233,
+        "danmaku": 1,
+        "reply": 10,
+        "favorite": 10,
+        "coin": 10,
+        "share": 20,
+        "like": 74
+    },
+    "116063639438877": {
+        "view": 207,
+        "danmaku": 0,
+        "reply": 1,
+        "favorite": 5,
+        "coin": 5,
+        "share": 1,
+        "like": 19
+    },
+    "116063639445038": {
+        "view": 1246,
+        "danmaku": 0,
+        "reply": 5,
+        "favorite": 3,
+        "coin": 3,
+        "share": 1,
+        "like": 8
+    },
+    "116063538781999": {
+        "view": 102,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 1,
+        "coin": 0,
+        "share": 0,
+        "like": 4
+    },
+    "116063522001166": {
+        "view": 82,
+        "danmaku": 0,
+        "reply": 3,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 6
+    },
+    "116063320803308": {
+        "view": 192,
+        "danmaku": 0,
+        "reply": 3,
+        "favorite": 3,
+        "coin": 2,
+        "share": 1,
+        "like": 15
+    },
+    "116063454953528": {
+        "view": 402,
+        "danmaku": 1,
+        "reply": 1,
+        "favorite": 4,
+        "coin": 9,
+        "share": 1,
+        "like": 12
+    },
+    "116062666426183": {
+        "view": 1736,
+        "danmaku": 5,
+        "reply": 4,
+        "favorite": 2,
+        "coin": 2,
+        "share": 2,
+        "like": 23
+    },
+    "116063337520978": {
+        "view": 402,
+        "danmaku": 0,
+        "reply": 3,
+        "favorite": 41,
+        "coin": 3,
+        "share": 2,
+        "like": 89
+    },
+    "116060351108726": {
+        "view": 354,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 2,
+        "coin": 0,
+        "share": 0,
+        "like": 14
+    },
+    "116063287116072": {
+        "view": 2810,
+        "danmaku": 1,
+        "reply": 4,
+        "favorite": 15,
+        "coin": 2,
+        "share": 0,
+        "like": 17
+    },
+    "116063236784500": {
+        "view": 1487,
+        "danmaku": 0,
+        "reply": 2,
+        "favorite": 26,
+        "coin": 2,
+        "share": 4,
+        "like": 55
+    },
+    "116063152969345": {
+        "view": 234,
+        "danmaku": 2,
+        "reply": 2,
+        "favorite": 4,
+        "coin": 2,
+        "share": 0,
+        "like": 5
+    },
+    "116062767029946": {
+        "view": 177,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 3,
+        "coin": 4,
+        "share": 1,
+        "like": 5
+    },
+    "116061055751647": {
+        "view": 537,
+        "danmaku": 0,
+        "reply": 3,
+        "favorite": 9,
+        "coin": 0,
+        "share": 1,
+        "like": 17
+    },
+    "116062699986225": {
+        "view": 60341,
+        "danmaku": 31,
+        "reply": 156,
+        "favorite": 1125,
+        "coin": 65,
+        "share": 334,
+        "like": 3081
+    },
+    "116062666359520": {
+        "view": 120676,
+        "danmaku": 43,
+        "reply": 154,
+        "favorite": 5687,
+        "coin": 211,
+        "share": 876,
+        "like": 9802
+    },
+    "116062632810003": {
+        "view": 829,
+        "danmaku": 1,
+        "reply": 6,
+        "favorite": 2,
+        "coin": 2,
+        "share": 2,
+        "like": 20
+    },
+    "116062079159340": {
+        "view": 25606,
+        "danmaku": 6,
+        "reply": 58,
+        "favorite": 300,
+        "coin": 35,
+        "share": 580,
+        "like": 1508
+    },
+    "116062565828287": {
+        "view": 303,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 4
+    },
+    "116062532345117": {
+        "view": 147,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 2,
+        "share": 1,
+        "like": 3
+    },
+    "116050435775900": {
+        "view": 64811,
+        "danmaku": 206,
+        "reply": 156,
+        "favorite": 1078,
+        "coin": 701,
+        "share": 270,
+        "like": 3574
+    },
+    "116062364372909": {
+        "view": 584,
+        "danmaku": 0,
+        "reply": 2,
+        "favorite": 0,
+        "coin": 2,
+        "share": 0,
+        "like": 15
+    },
+    "116062280556190": {
+        "view": 14874,
+        "danmaku": 20,
+        "reply": 159,
+        "favorite": 300,
+        "coin": 66,
+        "share": 49,
+        "like": 342
+    },
+    "116062246998152": {
+        "view": 61572,
+        "danmaku": 134,
+        "reply": 275,
+        "favorite": 1741,
+        "coin": 272,
+        "share": 615,
+        "like": 3343
+    },
+    "116062213375885": {
+        "view": 489,
+        "danmaku": 3,
+        "reply": 2,
+        "favorite": 4,
+        "coin": 1,
+        "share": 0,
+        "like": 20
+    },
+    "116062213378349": {
+        "view": 1067,
+        "danmaku": 1,
+        "reply": 4,
+        "favorite": 12,
+        "coin": 1,
+        "share": 5,
+        "like": 64
+    },
+    "116062079156363": {
+        "view": 360,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 4
+    },
+    "116062062383263": {
+        "view": 966,
+        "danmaku": 0,
+        "reply": 3,
+        "favorite": 7,
+        "coin": 0,
+        "share": 0,
+        "like": 13
+    },
+    "116062028891712": {
+        "view": 141,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 1,
+        "coin": 0,
+        "share": 0,
+        "like": 4
+    },
+    "116061945008599": {
+        "view": 2196,
+        "danmaku": 0,
+        "reply": 11,
+        "favorite": 15,
+        "coin": 2,
+        "share": 21,
+        "like": 123
+    },
+    "116061911450344": {
+        "view": 202,
+        "danmaku": 0,
+        "reply": 3,
+        "favorite": 3,
+        "coin": 2,
+        "share": 0,
+        "like": 17
+    },
+    "116061693288343": {
+        "view": 242,
+        "danmaku": 0,
+        "reply": 5,
+        "favorite": 4,
+        "coin": 4,
+        "share": 1,
+        "like": 12
+    },
+    "116061609400116": {
+        "view": 157,
+        "danmaku": 0,
+        "reply": 2,
+        "favorite": 1,
+        "coin": 0,
+        "share": 1,
+        "like": 4
+    },
+    "116061592688556": {
+        "view": 3253,
+        "danmaku": 137,
+        "reply": 28,
+        "favorite": 269,
+        "coin": 61,
+        "share": 226,
+        "like": 464
+    },
+    "116061491961762": {
+        "view": 560,
+        "danmaku": 1,
+        "reply": 7,
+        "favorite": 11,
+        "coin": 2,
+        "share": 6,
+        "like": 16
+    },
+    "116061374580841": {
+        "view": 173,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 1,
+        "coin": 0,
+        "share": 0,
+        "like": 7
+    },
+    "116060636387103": {
+        "view": 316,
+        "danmaku": 0,
+        "reply": 2,
+        "favorite": 1,
+        "coin": 0,
+        "share": 0,
+        "like": 7
+    },
+    "116059008925933": {
+        "view": 2279,
+        "danmaku": 1,
+        "reply": 8,
+        "favorite": 10,
+        "coin": 6,
+        "share": 16,
+        "like": 66
+    },
+    "116061290693160": {
+        "view": 10915,
+        "danmaku": 0,
+        "reply": 33,
+        "favorite": 7,
+        "coin": 0,
+        "share": 5,
+        "like": 79
+    },
+    "116061223588138": {
+        "view": 133,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 3,
+        "coin": 2,
+        "share": 0,
+        "like": 5
+    },
+    "116061206745496": {
+        "view": 408,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 3,
+        "coin": 2,
+        "share": 0,
+        "like": 8
+    },
+    "116061156412522": {
+        "view": 2836,
+        "danmaku": 14,
+        "reply": 9,
+        "favorite": 216,
+        "coin": 14,
+        "share": 5,
+        "like": 974
+    },
+    "116061139633920": {
+        "view": 207,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 2,
+        "share": 0,
+        "like": 7
+    },
+    "116061122855662": {
+        "view": 391,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 3
+    },
+    "116059025708366": {
+        "view": 920203,
+        "danmaku": 281,
+        "reply": 1004,
+        "favorite": 23287,
+        "coin": 3318,
+        "share": 7115,
+        "like": 79005
+    },
+    "116061072529210": {
+        "view": 10131,
+        "danmaku": 6,
+        "reply": 43,
+        "favorite": 226,
+        "coin": 12,
+        "share": 72,
+        "like": 715
+    },
+    "116060955085028": {
+        "view": 103,
+        "danmaku": 2,
+        "reply": 0,
+        "favorite": 2,
+        "coin": 2,
+        "share": 0,
+        "like": 3
+    },
+    "116059579352938": {
+        "view": 35214,
+        "danmaku": 16,
+        "reply": 85,
+        "favorite": 940,
+        "coin": 66,
+        "share": 101,
+        "like": 2712
+    },
+    "116060837647964": {
+        "view": 151,
+        "danmaku": 0,
+        "reply": 1,
+        "favorite": 2,
+        "coin": 0,
+        "share": 0,
+        "like": 3
+    },
+    "116058925109033": {
+        "view": 6935,
+        "danmaku": 0,
+        "reply": 6,
+        "favorite": 188,
+        "coin": 9,
+        "share": 29,
+        "like": 820
+    },
+    "116060837650315": {
+        "view": 2111,
+        "danmaku": 0,
+        "reply": 1,
+        "favorite": 10,
+        "coin": 4,
+        "share": 0,
+        "like": 37
+    },
+    "116060820872741": {
+        "view": 406,
+        "danmaku": 0,
+        "reply": 10,
+        "favorite": 2,
+        "coin": 0,
+        "share": 0,
+        "like": 5
+    },
+    "116060787316336": {
+        "view": 3397,
+        "danmaku": 11,
+        "reply": 9,
+        "favorite": 16,
+        "coin": 3,
+        "share": 4,
+        "like": 54
+    },
+    "116060686647527": {
+        "view": 122,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 0
+    },
+    "116060653097408": {
+        "view": 414,
+        "danmaku": 0,
+        "reply": 1,
+        "favorite": 5,
+        "coin": 2,
+        "share": 1,
+        "like": 18
+    },
+    "116059914898510": {
+        "view": 445,
+        "danmaku": 1,
+        "reply": 1,
+        "favorite": 1,
+        "coin": 0,
+        "share": 0,
+        "like": 11
+    },
+    "116060585986085": {
+        "view": 1481,
+        "danmaku": 0,
+        "reply": 6,
+        "favorite": 2,
+        "coin": 0,
+        "share": 4,
+        "like": 16
+    },
+    "116060451770851": {
+        "view": 1448,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 6,
+        "coin": 0,
+        "share": 0,
+        "like": 21
+    },
+    "116058841226740": {
+        "view": 331,
+        "danmaku": 4,
+        "reply": 1,
+        "favorite": 7,
+        "coin": 7,
+        "share": 1,
+        "like": 29
+    },
+    "116060300775429": {
+        "view": 448,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 1,
+        "like": 3
+    },
+    "116059965227532": {
+        "view": 8517,
+        "danmaku": 49,
+        "reply": 99,
+        "favorite": 223,
+        "coin": 108,
+        "share": 144,
+        "like": 521
+    },
+    "116058925041157": {
+        "view": 340,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 2,
+        "coin": 0,
+        "share": 0,
+        "like": 6
+    },
+    "116059025707156": {
+        "view": 1305,
+        "danmaku": 5,
+        "reply": 4,
+        "favorite": 10,
+        "coin": 0,
+        "share": 7,
+        "like": 32
+    },
+    "116058992218238": {
+        "view": 583,
+        "danmaku": 2,
+        "reply": 1,
+        "favorite": 18,
+        "coin": 2,
+        "share": 3,
+        "like": 26
+    },
+    "116058858000621": {
+        "view": 131,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 1,
+        "coin": 2,
+        "share": 0,
+        "like": 4
+    },
+    "116058857998233": {
+        "view": 1068,
+        "danmaku": 0,
+        "reply": 14,
+        "favorite": 8,
+        "coin": 2,
+        "share": 4,
+        "like": 64
+    },
+    "116058807666605": {
+        "view": 111,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 4
+    },
+    "116058673383353": {
+        "view": 324,
+        "danmaku": 0,
+        "reply": 2,
+        "favorite": 1,
+        "coin": 0,
+        "share": 1,
+        "like": 7
+    },
+    "116057012440082": {
+        "view": 102,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
+        "share": 0,
+        "like": 2
+    },
+    "116058572720107": {
+        "view": 530,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 1,
+        "coin": 2,
+        "share": 1,
+        "like": 8
+    },
+    "116058572718419": {
+        "view": 167,
+        "danmaku": 1,
+        "reply": 2,
+        "favorite": 0,
+        "coin": 2,
+        "share": 0,
+        "like": 14
+    },
+    "116058572785359": {
+        "view": 115411,
+        "danmaku": 97,
+        "reply": 326,
+        "favorite": 1621,
+        "coin": 232,
+        "share": 2393,
+        "like": 4598
+    },
+    "116058488898047": {
+        "view": 329,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 1,
+        "coin": 2,
+        "share": 1,
+        "like": 5
+    },
+    "116058472059111": {
+        "view": 294,
+        "danmaku": 0,
+        "reply": 0,
+        "favorite": 0,
+        "coin": 0,
         "share": 0,
         "like": 3
     }

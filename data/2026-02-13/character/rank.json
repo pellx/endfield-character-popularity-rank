@@ -1,0 +1,632 @@
+[
+    [
+        "管理员",
+        {
+            "allView": 194477663,
+            "allDanmaku": 196258,
+            "allReply": 636583,
+            "allFavorite": 3838846,
+            "allCoin": 716256,
+            "allShare": 1162889,
+            "allLike": 13213637,
+            "danmakuRate": 0.001009154449736706,
+            "replyRate": 0.0032732962074246224,
+            "favoriteRate": 0.019739264247846992,
+            "coinRate": 0.003682973073966993,
+            "shareRate": 0.005979550433102693,
+            "likeRate": 0.06794423960172619
+        }
+    ],
+    [
+        "莱万汀",
+        {
+            "allView": 170539087,
+            "allDanmaku": 174952,
+            "allReply": 777669,
+            "allFavorite": 2818492,
+            "allCoin": 777976,
+            "allShare": 772242,
+            "allLike": 9061927,
+            "danmakuRate": 0.0010258762495551754,
+            "replyRate": 0.004560063086534155,
+            "favoriteRate": 0.01652695597856135,
+            "coinRate": 0.004561863260345335,
+            "shareRate": 0.004528240470008846,
+            "likeRate": 0.05313695004631431
+        }
+    ],
+    [
+        "陈千语",
+        {
+            "allView": 157612856,
+            "allDanmaku": 171145,
+            "allReply": 520915,
+            "allFavorite": 3522137,
+            "allCoin": 637291,
+            "allShare": 1301826,
+            "allLike": 12370961,
+            "danmakuRate": 0.001085856847325596,
+            "replyRate": 0.003305028599284892,
+            "favoriteRate": 0.022346761977672925,
+            "coinRate": 0.004043394759350121,
+            "shareRate": 0.00825964343759088,
+            "likeRate": 0.07848954225859886
+        }
+    ],
+    [
+        "洁尔佩塔",
+        {
+            "allView": 60571814,
+            "allDanmaku": 68230,
+            "allReply": 271974,
+            "allFavorite": 993921,
+            "allCoin": 230117,
+            "allShare": 216973,
+            "allLike": 3500917,
+            "danmakuRate": 0.0011264314929311594,
+            "replyRate": 0.004490108146833639,
+            "favoriteRate": 0.01640896842863302,
+            "coinRate": 0.003799077178057154,
+            "shareRate": 0.003582078562446907,
+            "likeRate": 0.05779778928533015
+        }
+    ],
+    [
+        "伊冯",
+        {
+            "allView": 52130423,
+            "allDanmaku": 46930,
+            "allReply": 187259,
+            "allFavorite": 1263676,
+            "allCoin": 155991,
+            "allShare": 244728,
+            "allLike": 3034569,
+            "danmakuRate": 0.0009002420544287152,
+            "replyRate": 0.00359212501321685,
+            "favoriteRate": 0.02424066222826041,
+            "coinRate": 0.002992321719846361,
+            "shareRate": 0.004694533081104423,
+            "likeRate": 0.0582110937751053
+        }
+    ],
+    [
+        "庄方宜",
+        {
+            "allView": 45497847,
+            "allDanmaku": 55892,
+            "allReply": 176065,
+            "allFavorite": 753326,
+            "allCoin": 211370,
+            "allShare": 352760,
+            "allLike": 2659208,
+            "danmakuRate": 0.0012284537062060607,
+            "replyRate": 0.0038697434656689697,
+            "favoriteRate": 0.016557398494979367,
+            "coinRate": 0.004645714232462159,
+            "shareRate": 0.007753333740092499,
+            "likeRate": 0.0584468962136407
+        }
+    ],
+    [
+        "佩丽卡",
+        {
+            "allView": 42336482,
+            "allDanmaku": 38733,
+            "allReply": 121026,
+            "allFavorite": 1203547,
+            "allCoin": 270019,
+            "allShare": 280890,
+            "allLike": 3151117,
+            "danmakuRate": 0.0009148846870440325,
+            "replyRate": 0.002858669200273438,
+            "favoriteRate": 0.02842812899692211,
+            "coinRate": 0.006377927046986874,
+            "shareRate": 0.0066347032180259285,
+            "likeRate": 0.0744302969143658
+        }
+    ],
+    [
+        "别礼",
+        {
+            "allView": 29731596,
+            "allDanmaku": 19126,
+            "allReply": 126168,
+            "allFavorite": 338398,
+            "allCoin": 70357,
+            "allShare": 151986,
+            "allLike": 1025327,
+            "danmakuRate": 0.0006432886871162689,
+            "replyRate": 0.004243566196595494,
+            "favoriteRate": 0.011381763313958548,
+            "coinRate": 0.002366405006767716,
+            "shareRate": 0.005111935292275083,
+            "likeRate": 0.03448610580857799
+        }
+    ],
+    [
+        "大潘",
+        {
+            "allView": 27825897,
+            "allDanmaku": 23544,
+            "allReply": 155628,
+            "allFavorite": 202046,
+            "allCoin": 37328,
+            "allShare": 548364,
+            "allLike": 1288548,
+            "danmakuRate": 0.000846118245671712,
+            "replyRate": 0.005592919229417142,
+            "favoriteRate": 0.007261077432253939,
+            "coinRate": 0.0013414841095155312,
+            "shareRate": 0.019706965072609696,
+            "likeRate": 0.04630750820692292
+        }
+    ],
+    [
+        "艾尔黛拉",
+        {
+            "allView": 24431154,
+            "allDanmaku": 19348,
+            "allReply": 83240,
+            "allFavorite": 441654,
+            "allCoin": 77523,
+            "allShare": 107086,
+            "allLike": 1332181,
+            "danmakuRate": 0.0007919396360917034,
+            "replyRate": 0.0034071250417755526,
+            "favoriteRate": 0.01807749162902859,
+            "coinRate": 0.0031731205503792185,
+            "shareRate": 0.004383173861407698,
+            "likeRate": 0.05452795825657854
+        }
+    ],
+    [
+        "骏卫",
+        {
+            "allView": 23941711,
+            "allDanmaku": 25180,
+            "allReply": 114413,
+            "allFavorite": 237230,
+            "allCoin": 92466,
+            "allShare": 105287,
+            "allLike": 936330,
+            "danmakuRate": 0.0010517209462715114,
+            "replyRate": 0.004778814480768961,
+            "favoriteRate": 0.009908648136774847,
+            "coinRate": 0.003862129825970674,
+            "shareRate": 0.004397638731933623,
+            "likeRate": 0.039108732073963634
+        }
+    ],
+    [
+        "余烬",
+        {
+            "allView": 23506726,
+            "allDanmaku": 23502,
+            "allReply": 114069,
+            "allFavorite": 217721,
+            "allCoin": 53914,
+            "allShare": 92751,
+            "allLike": 659360,
+            "danmakuRate": 0.0009997989086273048,
+            "replyRate": 0.004852610914314017,
+            "favoriteRate": 0.009262072086854116,
+            "coinRate": 0.0022935562232887633,
+            "shareRate": 0.00394572158003962,
+            "likeRate": 0.028049842923687333
+        }
+    ],
+    [
+        "汤汤",
+        {
+            "allView": 16255445,
+            "allDanmaku": 13273,
+            "allReply": 54322,
+            "allFavorite": 216976,
+            "allCoin": 55834,
+            "allShare": 104212,
+            "allLike": 807394,
+            "danmakuRate": 0.0008165263506150493,
+            "replyRate": 0.0033417723512476987,
+            "favoriteRate": 0.013347895837493478,
+            "coinRate": 0.0034347873321962374,
+            "shareRate": 0.00641089761548222,
+            "likeRate": 0.04966913857669608
+        }
+    ],
+    [
+        "狼卫",
+        {
+            "allView": 14485485,
+            "allDanmaku": 10455,
+            "allReply": 61614,
+            "allFavorite": 203745,
+            "allCoin": 41683,
+            "allShare": 79308,
+            "allLike": 670482,
+            "danmakuRate": 0.000721756936563951,
+            "replyRate": 0.004253498985122073,
+            "favoriteRate": 0.014065458349136507,
+            "coinRate": 0.0028775700035193847,
+            "shareRate": 0.0054749975251089265,
+            "likeRate": 0.046286469090508944
+        }
+    ],
+    [
+        "黎风",
+        {
+            "allView": 13198320,
+            "allDanmaku": 15206,
+            "allReply": 73836,
+            "allFavorite": 129948,
+            "allCoin": 72837,
+            "allShare": 56817,
+            "allLike": 343603,
+            "danmakuRate": 0.0011521162426645025,
+            "replyRate": 0.005594347947742747,
+            "favoriteRate": 0.00984579781019116,
+            "coinRate": 0.0055186565018383775,
+            "shareRate": 0.0043048657476962415,
+            "likeRate": 0.026033841728807777
+        }
+    ],
+    [
+        "秋栗",
+        {
+            "allView": 6552012,
+            "allDanmaku": 4100,
+            "allReply": 26073,
+            "allFavorite": 80755,
+            "allCoin": 15064,
+            "allShare": 31217,
+            "allLike": 245505,
+            "danmakuRate": 0.0006257618841720858,
+            "replyRate": 0.0039793877087850715,
+            "favoriteRate": 0.012325219745443119,
+            "coinRate": 0.002299140737358122,
+            "shareRate": 0.004764489936146341,
+            "likeRate": 0.0374701637496751
+        }
+    ],
+    [
+        "阿达希尔",
+        {
+            "allView": 4783461,
+            "allDanmaku": 3143,
+            "allReply": 14400,
+            "allFavorite": 134320,
+            "allCoin": 16893,
+            "allShare": 27526,
+            "allLike": 470653,
+            "danmakuRate": 0.0006570554966256656,
+            "replyRate": 0.003010371985812786,
+            "favoriteRate": 0.028080080912109263,
+            "coinRate": 0.0035315426358566242,
+            "shareRate": 0.005754409672325191,
+            "likeRate": 0.09839170876657952
+        }
+    ],
+    [
+        "艾维文娜",
+        {
+            "allView": 4581664,
+            "allDanmaku": 5900,
+            "allReply": 22878,
+            "allFavorite": 72084,
+            "allCoin": 52355,
+            "allShare": 32358,
+            "allLike": 263770,
+            "danmakuRate": 0.0012877414651660476,
+            "replyRate": 0.004993381227130312,
+            "favoriteRate": 0.01573314504661515,
+            "coinRate": 0.011427068543859055,
+            "shareRate": 0.0070624980220072835,
+            "likeRate": 0.057570773943533625
+        }
+    ],
+    [
+        "M3",
+        {
+            "allView": 4578185,
+            "allDanmaku": 5457,
+            "allReply": 17408,
+            "allFavorite": 116591,
+            "allCoin": 32018,
+            "allShare": 16096,
+            "allLike": 335876,
+            "danmakuRate": 0.001191956814336508,
+            "replyRate": 0.003802379370344499,
+            "favoriteRate": 0.025466636785836137,
+            "coinRate": 0.006993599648419701,
+            "shareRate": 0.003515802983976623,
+            "likeRate": 0.07336442861867123
+        }
+    ],
+    [
+        "塔塔",
+        {
+            "allView": 4570516,
+            "allDanmaku": 9336,
+            "allReply": 14702,
+            "allFavorite": 68880,
+            "allCoin": 25007,
+            "allShare": 10329,
+            "allLike": 164277,
+            "danmakuRate": 0.0020426573186359443,
+            "replyRate": 0.0032167039308682146,
+            "favoriteRate": 0.015070505152918148,
+            "coinRate": 0.0054713722758278766,
+            "shareRate": 0.002259919392051271,
+            "likeRate": 0.03594276096117791
+        }
+    ],
+    [
+        "安塔尔",
+        {
+            "allView": 3419802,
+            "allDanmaku": 2559,
+            "allReply": 12895,
+            "allFavorite": 20338,
+            "allCoin": 5327,
+            "allShare": 3943,
+            "allLike": 133983,
+            "danmakuRate": 0.0007482887172155823,
+            "replyRate": 0.0037706850365357304,
+            "favoriteRate": 0.005947126194111182,
+            "coinRate": 0.0015576920658880058,
+            "shareRate": 0.001152990391551794,
+            "likeRate": 0.03917857256689932
+        }
+    ],
+    [
+        "埃特拉",
+        {
+            "allView": 3124293,
+            "allDanmaku": 2338,
+            "allReply": 12256,
+            "allFavorite": 75371,
+            "allCoin": 8741,
+            "allShare": 15901,
+            "allLike": 205193,
+            "danmakuRate": 0.0007483290625018004,
+            "replyRate": 0.003922806240385828,
+            "favoriteRate": 0.02412417013251634,
+            "coinRate": 0.002797752068147236,
+            "shareRate": 0.005089469813020157,
+            "likeRate": 0.06567659765694266
+        }
+    ],
+    [
+        "赛希",
+        {
+            "allView": 2899464,
+            "allDanmaku": 4856,
+            "allReply": 15180,
+            "allFavorite": 82153,
+            "allCoin": 20233,
+            "allShare": 39868,
+            "allLike": 236364,
+            "danmakuRate": 0.0016747917288189372,
+            "replyRate": 0.005235448608622626,
+            "favoriteRate": 0.02833384779605893,
+            "coinRate": 0.006978183906341342,
+            "shareRate": 0.01375012286749452,
+            "likeRate": 0.08151986659607893
+        }
+    ],
+    [
+        "昼雪",
+        {
+            "allView": 2889822,
+            "allDanmaku": 2657,
+            "allReply": 17092,
+            "allFavorite": 52589,
+            "allCoin": 4974,
+            "allShare": 47193,
+            "allLike": 194997,
+            "danmakuRate": 0.000919433473953249,
+            "replyRate": 0.005914549091760983,
+            "favoriteRate": 0.018198000361959885,
+            "coinRate": 0.0017212126832681447,
+            "shareRate": 0.016330757973758256,
+            "likeRate": 0.06747714306377933
+        }
+    ],
+    [
+        "安德烈",
+        {
+            "allView": 2887049,
+            "allDanmaku": 2799,
+            "allReply": 9596,
+            "allFavorite": 15670,
+            "allCoin": 4284,
+            "allShare": 4685,
+            "allLike": 76470,
+            "danmakuRate": 0.0009695017405309919,
+            "replyRate": 0.0033238080393481234,
+            "favoriteRate": 0.005427685699935921,
+            "coinRate": 0.001483867615732322,
+            "shareRate": 0.0016227637207530178,
+            "likeRate": 0.026487244765417986
+        }
+    ],
+    [
+        "萤石",
+        {
+            "allView": 2738542,
+            "allDanmaku": 6226,
+            "allReply": 10887,
+            "allFavorite": 80611,
+            "allCoin": 11723,
+            "allShare": 17340,
+            "allLike": 140683,
+            "danmakuRate": 0.0022734716964458836,
+            "replyRate": 0.003975471628526556,
+            "favoriteRate": 0.029435725493446696,
+            "coinRate": 0.004280743446423883,
+            "shareRate": 0.006331834117631164,
+            "likeRate": 0.051371477460824974
+        }
+    ],
+    [
+        "弧光",
+        {
+            "allView": 2448260,
+            "allDanmaku": 1275,
+            "allReply": 8493,
+            "allFavorite": 22186,
+            "allCoin": 6256,
+            "allShare": 17365,
+            "allLike": 130924,
+            "danmakuRate": 0.0005207778092286729,
+            "replyRate": 0.003468992889238525,
+            "favoriteRate": 0.009061942333762618,
+            "coinRate": 0.002555283117282022,
+            "shareRate": 0.007092789535102671,
+            "likeRate": 0.053476324623886094
+        }
+    ],
+    [
+        "聂菲斯",
+        {
+            "allView": 2286517,
+            "allDanmaku": 1458,
+            "allReply": 8728,
+            "allFavorite": 35181,
+            "allCoin": 4360,
+            "allShare": 7874,
+            "allLike": 145994,
+            "danmakuRate": 0.0006376507860423579,
+            "replyRate": 0.003817157791891426,
+            "favoriteRate": 0.015386277300244302,
+            "coinRate": 0.0019068295110731689,
+            "shareRate": 0.0034436641216032413,
+            "likeRate": 0.06384992377055418
+        }
+    ],
+    [
+        "弭弗",
+        {
+            "allView": 1967773,
+            "allDanmaku": 798,
+            "allReply": 4597,
+            "allFavorite": 26134,
+            "allCoin": 6440,
+            "allShare": 14012,
+            "allLike": 114213,
+            "danmakuRate": 0.00040553437539066987,
+            "replyRate": 0.002336142260239235,
+            "favoriteRate": 0.013280996699824268,
+            "coinRate": 0.0032727335557843533,
+            "shareRate": 0.007120736426032664,
+            "likeRate": 0.05804172633645937
+        }
+    ],
+    [
+        "卡契尔",
+        {
+            "allView": 1586009,
+            "allDanmaku": 3007,
+            "allReply": 7975,
+            "allFavorite": 15430,
+            "allCoin": 7019,
+            "allShare": 8682,
+            "allLike": 71240,
+            "danmakuRate": 0.001895952736741887,
+            "replyRate": 0.005028341561528616,
+            "favoriteRate": 0.009728816337854112,
+            "coinRate": 0.0044255710871936495,
+            "shareRate": 0.005474114286795165,
+            "likeRate": 0.04491774957282741
+        }
+    ],
+    [
+        "菲奥娜",
+        {
+            "allView": 1122629,
+            "allDanmaku": 567,
+            "allReply": 1580,
+            "allFavorite": 4399,
+            "allCoin": 1545,
+            "allShare": 2443,
+            "allLike": 22999,
+            "danmakuRate": 0.0005050640014964859,
+            "replyRate": 0.0014074093868861512,
+            "favoriteRate": 0.003918477147412772,
+            "coinRate": 0.0013762325966703189,
+            "shareRate": 0.002176139957065106,
+            "likeRate": 0.02048671423354088
+        }
+    ],
+    [
+        "阿列什",
+        {
+            "allView": 1030311,
+            "allDanmaku": 1035,
+            "allReply": 9191,
+            "allFavorite": 13186,
+            "allCoin": 3507,
+            "allShare": 7490,
+            "allLike": 27318,
+            "danmakuRate": 0.0010045500780346147,
+            "replyRate": 0.008920598808904487,
+            "favoriteRate": 0.012798065052139545,
+            "coinRate": 0.003403823307891202,
+            "shareRate": 0.007269642593699772,
+            "likeRate": 0.026514298581400586
+        }
+    ],
+    [
+        "秦茳尺",
+        {
+            "allView": 456201,
+            "allDanmaku": 579,
+            "allReply": 1540,
+            "allFavorite": 9095,
+            "allCoin": 2611,
+            "allShare": 11261,
+            "allLike": 38410,
+            "danmakuRate": 0.001269174620014818,
+            "replyRate": 0.0033756976076387214,
+            "favoriteRate": 0.019936343987970243,
+            "coinRate": 0.005723341852951105,
+            "shareRate": 0.024684240752999766,
+            "likeRate": 0.0841951591619502
+        }
+    ],
+    [
+        "终末地大山",
+        {
+            "allView": 76118,
+            "allDanmaku": 145,
+            "allReply": 526,
+            "allFavorite": 542,
+            "allCoin": 263,
+            "allShare": 196,
+            "allLike": 1526,
+            "danmakuRate": 0.0019049120456127906,
+            "replyRate": 0.006910232662016054,
+            "favoriteRate": 0.007120429853256086,
+            "coinRate": 0.003455116331008027,
+            "shareRate": 0.0025749155926903925,
+            "likeRate": 0.02004755711451806
+        }
+    ],
+    [
+        "莱西娅",
+        {
+            "allView": 46548,
+            "allDanmaku": 171,
+            "allReply": 124,
+            "allFavorite": 124,
+            "allCoin": 35,
+            "allShare": 181,
+            "allLike": 730,
+            "danmakuRate": 0.003673548303937786,
+            "replyRate": 0.002663859588820383,
+            "favoriteRate": 0.002663859588820383,
+            "coinRate": 0.0007518958516831726,
+            "shareRate": 0.003888375690132978,
+            "likeRate": 0.01568239919224903
+        }
+    ]
+]

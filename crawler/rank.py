@@ -67,7 +67,8 @@ def saveJson(path,name):
 async def main():
   for kw in keywords:
     await openAndRank(kw)
-  saveJson(save,rank) 
+  rank_temp = sorted(rank.items(), key=lambda x: x[1]['allView'], reverse=True)
+  saveJson(save,rank_temp) 
 
 
 asyncio.run(main())

@@ -47,8 +47,8 @@ keywords = ["埃特拉",
 
 max_retries = 30
 
-start_data_str = "2026-01-22"
-start_data = datetime.strptime(start_data_str, "%Y-%m-%d") 
+target_data_str = "2026-02-12"
+target_data = datetime.strptime(target_data_str, "%Y-%m-%d") 
 today_data_str = datetime.now().strftime("%Y-%m-%d")
 
 def get_days_diff(past_date):
@@ -56,7 +56,7 @@ def get_days_diff(past_date):
     diff = today - past_date
     return diff.days
 
-async def get_video_list_api(keyword,page,data):
+async def get_video_list_api(keyword,page,start_data_str,end_data_str):
   for attempt in range(max_retries):
     try:
       res = await search.search_by_type(
@@ -67,7 +67,7 @@ async def get_video_list_api(keyword,page,data):
         order_sort=0,
         page=page,
         time_start=start_data_str,
-        time_end=data
+        time_end=end_data_str
       )
       return res
     except (httpx.ConnectError, httpx.RemoteProtocolError,ResponseCodeException,Exception) as e:
@@ -79,19 +79,19 @@ async def get_video_list_api(keyword,page,data):
         print(f"达到最大链接{max_retries},任务失败")
         return None
 
-async def get_video_list(IDdictionary,keyword,data):
+async def get_video_list(IDdictionary,keyword,st_data,ed_data):
   sleepTimes = 0
   sameTime = 0
   for i in range(24):
-    res = await get_video_list_api(keyword,i+1,data)
+    res = await get_video_list_api(keyword,i+1,st_data,ed_data)
     if (res == None):
       return IDdictionary,None
     if "result" not in res:
       break
     for result in res["result"]:
-      if sameTime == 5:
+      if sameTime >= 5:
         return IDdictionary,sleepTimes
-      id = result["id"]
+      id = str(result["id"])
       if id in IDdictionary:
         sameTime += 1
       else:
@@ -104,15 +104,6 @@ async def get_video_list(IDdictionary,keyword,data):
 def saveJson(path,name):
   with open(path, "w", encoding="utf-8") as f:
     json.dump(name, f, indent=4, ensure_ascii=False)
-
-async def test():
-  data = start_data + timedelta(days=1)
-  data_str = data.strftime("%Y-%m-%d")
-  res = await get_video_list_api("陈千语",1,data_str)
-  for result in res["result"]:
-    print(result)
-  with open("test.json", "w", encoding="utf-8") as f:
-    json.dump(res, f, ensure_ascii=False, indent=4)
 
 async def mainTask(keyword):
   if not os.path.exists("character"):
@@ -132,18 +123,28 @@ async def mainTask(keyword):
       IDdictionary = {}
       saveJson(dictionPath,IDdictionary)
 
-  days = get_days_diff(start_data)
+  days = get_days_diff(target_data)
   for i in range(days):
     day = i +1
-    data = start_data + timedelta(days=i+1)
-    data_str = data.strftime("%Y-%m-%d")
-    IDdictionary,sleepTimes = await get_video_list(IDdictionary,keyword,data_str)
+    start_data = target_data + timedelta(days=i)
+    start_data_str = start_data.strftime("%Y-%m-%d")
+    end_data = target_data + timedelta(days=i+1)
+    end_data_str = end_data.strftime("%Y-%m-%d")
+    IDdictionary,sleepTimes = await get_video_list(IDdictionary,keyword,start_data_str,end_data_str)
     saveJson(dictionPath,IDdictionary)
-    print(f"[{keyword}][{data_str}]总获取{len(IDdictionary)}个视频")
+    print(f"[{keyword}][{end_data_str}]总获取{len(IDdictionary)}个视频")
     await asyncio.sleep(max(0, 1 -sleepTimes*0.2))
-    
+
+MAX_CONCURRENT_TASKS = 2
+
+async def bounded(semaphore, kw):
+  async with semaphore:
+    print(f"开始处理[{kw}]")
+    await mainTask(kw)
+
 async def main():
-  for keyword in keywords:
-    await mainTask(keyword)
+  semaphore = asyncio.Semaphore(MAX_CONCURRENT_TASKS)
+  tasks = [bounded(semaphore, kw) for kw in keywords]
+  await asyncio.gather(*tasks)
 
 asyncio.run(main())

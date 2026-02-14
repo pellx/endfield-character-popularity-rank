@@ -94,6 +94,9 @@ async def mainTask(keyword,today):
     videoNum += 1
     if (videoNum % 20) == 0:
       print(f"[{keyword}]:已处理{videoNum}个视频")
+      with open(video_list_json_url, "w", encoding="utf-8") as f:
+        json.dump(videoList, f, indent=4, ensure_ascii=False)
+
     if (videoList[video] == -1 or videoList[video] == None):
       await asyncio.sleep(0.4)
       info = await getVidoData(video)
@@ -119,9 +122,9 @@ async def mainTask(keyword,today):
   print(f"{keyword}done")
 
 async def bounded(semaphore, kw, today):
-    async with semaphore:
-      print(f"开始处理[{kw}]")
-      await mainTask(kw, today)
+  async with semaphore:
+    print(f"开始处理[{kw}]")
+    await mainTask(kw, today)
 
 async def cumView(today):
   semaphore = asyncio.Semaphore(MAX_CONCURRENT_TASKS)
