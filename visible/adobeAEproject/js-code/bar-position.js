@@ -1,17 +1,29 @@
-var thisRank = 33;
-var rankNum = 33;
-var maxShowPerTime = 6;
-var gapTime = 0.45454;
-var maxWidth = 6400;
-var FPS = 60
 var rank = footage("rank.json").sourceData;
-var maxRank = Math.max(0, rankNum - (Math.floor(time / gapTime) + maxShowPerTime));
-var data = rank[thisRank - 1];
-var maxData = rank[maxRank];
-var lstmaxData = rank[maxRank + 1];
-var toW = maxWidth * (data[1]["allView"] / maxData[1]["allView"]);
-var lsW = maxWidth * (data[1]["allView"] / lstmaxData[1]["allView"]);
-var passTime = (time % gapTime);
-var w = (toW * passTime + lsW * (gapTime - passTime)) / gapTime;
-var h = 30;
-[w, h];
+var global = footage("global.json").sourceData;
+var rankNum = global["rankNum"];
+var offset = global["offset"];
+var maxShowPerTime = global["maxShowPerTime"];
+var totalTime = global["totalTime"];
+var gapTime = totalTime / rankNum;
+var moveTim = global["moveTim"];
+var showTim = global["showTim"];
+var screenHigh = global["screenHigh"];
+var top = global["top"];
+var bottom = global["bottom"];
+var left = global["left"];
+var thisRank = rankNum - index + offset;
+var pH = bottom - ((rankNum - thisRank) * (bottom - top) / maxShowPerTime);
+if (time > gapTime * maxShowPerTime) {
+  var gapTimeFloat = ((time - gapTime * maxShowPerTime) % gapTime) / gapTime;
+  var gapTimeInt = (time - gapTime * maxShowPerTime) / gapTime - gapTimeFloat;
+  if (gapTimeFloat < moveTim) {
+    var h = pH + (gapTimeInt + (gapTimeFloat / moveTim)) * (bottom - top) / maxShowPerTime;
+  }
+  else {
+    var h = pH + (gapTimeInt + 1) * (bottom - top) / maxShowPerTime;
+  }
+}
+else {
+  var h = pH;
+}
+[left, Math.max(top, h)];

@@ -1,0 +1,12 @@
+{
+  "rankNum": 33,
+  "maxShowPerTime": 6,
+  "totalTime": 13,
+  "maxWidth": 2800,
+  "FPS": 60,
+  "top": -420,
+  "bottom": 420,
+  "screenHigh": 1080,
+  "left": -700,
+  "offset": 2
+}

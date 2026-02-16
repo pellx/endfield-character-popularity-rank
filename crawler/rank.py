@@ -6,41 +6,42 @@ import fnmatch
 from bilibili_api import video,sync,ResponseCodeException
 from datetime import datetime
 
-keywords = ["埃特拉", 
-"陈千语", 
-"管理员", 
-"黎风", 
-"萤石", 
-"佩丽卡", 
-"狼卫", 
-"伊冯", 
-"大潘", 
-"艾维文娜", 
-"莱万汀", 
-"别礼", 
-"秋栗", 
-"弧光", 
-"阿列什", 
-"骏卫", 
-"卡契尔", 
-"昼雪", 
-"余烬", 
-"安塔尔", 
-"赛希", 
-"洁尔佩塔", 
-"艾尔黛拉", 
-"M3", 
-"安德烈", 
-"菲奥娜", 
-"终末地大山", 
+keywords = ["庄方宜",
+"M3",
+"阿达希尔",
+"阿列什",
+"埃特拉",
+"艾尔黛拉",
+"艾维文娜",
+"安德烈",
+"安塔尔",
+"别礼",
+"陈千语",
+"大潘",
+"菲奥娜",
+"管理员",
+"弧光",
+"洁尔佩塔",
+"骏卫",
+"卡契尔",
+"莱万汀",
 "莱西娅",
-"秦茳尺", 
-"塔塔", 
-"汤汤", 
-"庄方宜", 
-"聂菲斯", 
-"阿达希尔", 
-"弭弗"]
+"狼卫",
+"黎风",
+"洛茜",
+"弭弗",
+"聂菲斯",
+"佩丽卡",
+"秦茳尺",
+"秋栗",
+"赛希",
+"塔塔",
+"汤汤",
+"伊冯",
+"萤石",
+"余烬",
+"终末地大山",
+"昼雪"]
 
 rank = {}
 save = os.path.join("character","rank.json")
@@ -56,7 +57,7 @@ async def openAndRank(keyword):
   suitfiles = [f for f in files if fnmatch.fnmatch(f, '*allData.json')]
   if len(suitfiles) == 0:
     return
-  jsonUrl = os.path.join(charDIr,suitfiles[0])
+  jsonUrl = os.path.join(charDIr,suitfiles[len(suitfiles)-1])
   dic = await getDataFromJson(jsonUrl)
   rank[keyword] = dic
 
