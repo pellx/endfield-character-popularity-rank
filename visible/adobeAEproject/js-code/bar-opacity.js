@@ -16,12 +16,18 @@ if (time > startTime && endTime > time) {
   if ((time - startTime) <= (endTime - time)) {
     var o = Math.min(1, Math.max(0, (time - startTime) / gapTime / showTim)) * 100;
   }
-  else {
+  else if (thisRank > maxShowPerTime) {
     var o = Math.min(1, Math.max(0, (endTime - time) / gapTime / showTim)) * 100;
   }
 }
-else {
-  var o = 0
+else if (time >= totalTime) var o = 100;
+else var o = 0;
+if (time >= totalTime) {
+  if (thisRank > maxShowPerTime) {
+    var o = Math.min(1, Math.max(0, (time - totalTime) / gapTime / showTim)) * 100;
+  }
+  else {
+    var o = 100;
+  }
 }
-
 o;

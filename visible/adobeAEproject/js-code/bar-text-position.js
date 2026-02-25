@@ -1,7 +1,7 @@
 var rank = footage("rank.json").sourceData;
 var global = footage("global.json").sourceData;
 var rankNum = global["rankNum"];
-var offset = global["offset"];
+var offset = global["offset-icon"];
 var maxShowPerTime = global["maxShowPerTime"];
 var totalTime = global["totalTime"];
 var gapTime = totalTime / rankNum;
@@ -12,10 +12,8 @@ var top = global["top"];
 var bottom = global["bottom"];
 var left = global["left-text"];
 var text_offset = global["text-high-offset"];
-var thisRank = 2 * rankNum - index + offset;
-
+var thisRank = rankNum - index + offset;
 var pH = bottom - ((rankNum - thisRank) * (bottom - top) / maxShowPerTime);
-
 if (time > gapTime * maxShowPerTime) {
   var gapTimeFloat = ((time - gapTime * maxShowPerTime) % gapTime) / gapTime;
   var gapTimeInt = (time - gapTime * maxShowPerTime) / gapTime - gapTimeFloat;
@@ -28,6 +26,9 @@ if (time > gapTime * maxShowPerTime) {
 }
 else {
   var h = pH;
+}
+if (time > totalTime) {
+  var h = bottom - (maxShowPerTime - thisRank) * (bottom - top) / maxShowPerTime;
 }
 
 [left, Math.max(top, h) + text_offset];

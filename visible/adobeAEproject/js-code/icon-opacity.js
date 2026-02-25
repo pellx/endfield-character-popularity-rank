@@ -6,6 +6,7 @@ var maxShowPerTime = global["maxShowPerTime"];
 var totalTime = global["totalTime"];
 var moveTim = global["moveTim"];
 var showTim = global["showTim"];
+var totalTime = global["totalTime"];
 var gapTime = totalTime / rankNum;
 var maxWidth = global["maxWidth"];
 var thisRank = rankNum - index + offset;
@@ -16,11 +17,14 @@ if (time > startTime && endTime > time) {
   if ((time - startTime) <= (endTime - time)) {
     var o = Math.min(1, Math.max(0, (time - startTime) / gapTime / showTim)) * 100;
   }
-  else {
+  else if (thisRank > maxShowPerTime) {
     var o = Math.min(1, Math.max(0, (endTime - time) / gapTime / showTim)) * 100;
   }
 }
 else {
-  var o = 0
+  var o = 0;
+}
+if (time > startTime + gapTime * showTim && time > totalTime - gapTime && thisRank <= maxShowPerTime) {
+  var o = Math.min(1, Math.max(0, (totalTime - time) / gapTime / showTim)) * 100;
 }
 o;

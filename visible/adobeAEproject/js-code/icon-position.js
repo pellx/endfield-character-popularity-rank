@@ -28,4 +28,7 @@ if (time > gapTime * maxShowPerTime) {
 else {
   var h = pH;
 }
+if (time > totalTime) {
+  var h = bottom - (maxShowPerTime - thisRank) * (bottom - top) / maxShowPerTime;
+}
 [left, Math.max(top, h) + text_offset, -20];

@@ -98,7 +98,7 @@ async def get_video_list(IDdictionary,keyword,st_data,ed_data):
       else:
         sameTime = 0
         IDdictionary[id] = -1
-    await asyncio.sleep(0.2)
+    await asyncio.sleep(0.5)
     sleepTimes += 1
   return IDdictionary,sleepTimes
 
@@ -134,9 +134,9 @@ async def mainTask(keyword):
     IDdictionary,sleepTimes = await get_video_list(IDdictionary,keyword,start_data_str,end_data_str)
     saveJson(dictionPath,IDdictionary)
     print(f"[{keyword}][{end_data_str}]总获取{len(IDdictionary)}个视频")
-    await asyncio.sleep(max(0, 1 -sleepTimes*0.2))
+    await asyncio.sleep(max(0, 1 -sleepTimes*0.5))
 
-MAX_CONCURRENT_TASKS = 2
+MAX_CONCURRENT_TASKS = 1
 
 async def bounded(semaphore, kw):
   async with semaphore:

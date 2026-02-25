@@ -98,7 +98,8 @@ async def mainTask(keyword,today):
       with open(video_list_json_url, "w", encoding="utf-8") as f:
         json.dump(videoList, f, indent=4, ensure_ascii=False)
 
-    if (videoList[video] == -1 or videoList[video] == None):
+    # if (videoList[video] == -1 or videoList[video] == None):
+    if (True):
       await asyncio.sleep(0.4)
       info = await getVidoData(video)
       if info == None:

@@ -1,0 +1,12 @@
+var rank = footage("rank.json").sourceData;
+var global = footage("global.json").sourceData;
+var rankNum = global["rankNum"];
+var offset = global["offset-icon"];
+var maxShowPerTime = global["maxShowPerTime"];
+var totalTime = global["totalTime"];
+var allTime = global["allTime"];
+var gapTime = totalTime / rankNum;
+var showTim = global["showTim"];
+var moveTim = global["moveTim"];
+var o = Math.min(1, Math.max(0, (time - totalTime - (allTime - totalTime) * showTim) / gapTime / moveTim)) * 60;
+o;
